@@ -1,0 +1,130 @@
+body{
+    background: linear-gradient(to right,#1c1c2b,#3b3b58);
+    font-family:'poppins';
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.containers{
+    border:2px solid rgba(255,215,0,0.4);
+    text-align:center;
+    background:#fdfdfd;
+    width:350px;
+    width:fit-content;
+    padding:50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: fadein 1s ease-in-out ;
+}
+
+input{
+    border: none;
+    border-bottom:2px solid #6a5acd ;
+width:100%;
+margin:18px 0;
+padding: 2px;
+font-size: 16px;
+transition: 0.3s;
+background: transparent;
+}
+input:focus{
+    outline: none;
+    border-bottom: 2px solid #b8860b;
+    transform: scale(1.05);
+}
+input[type="date"]{
+    border-bottom: 2px solid #6a5acd;
+    background: transparent;
+    outline: none;
+    width:100%;
+    padding: 12px;
+}
+.heading{
+    color: #2c2c54;
+    font-family:'merriweather',serif;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    animation: slideDown 1s ease-in-out;
+}
+.button,.final,.changes{
+width:100%;
+padding: 14px;
+margin-top: 18px;
+border: none;
+border-radius: 30px;
+font-size: 18px;
+color:white;
+cursor: pointer;
+background: linear-gradient(to right,#2b123d,#5f4a73);
+transition: all 0.3s ease;
+animation: pulse 3s infinite;
+}
+.button:hover,.final:hover,.changes:hover{
+    transform: scale(1.05);
+    background: linear-gradient(to right,#6e6e6d,#40314a);
+}
+input:focus,textarea:focus,select:focus{
+    outline: none; 
+        border-bottom: 2px solid rgb(0, 132, 255);
+
+}
+
+
+.success{
+  border:1px solid rgb(26, 71, 87);
+  background: linear-gradient(to right,#2e2e38,#40314a);
+  text-align: center;
+  color:#f1c40f;
+  margin: 20px;
+  box-shadow: 3px 2px 15px rgba(0,0,0,0.5);
+  padding: 18px;
+  border-radius: 15px;
+  animation: fadeInUP 1s ease-in-out;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+#notify{
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  text-decoration:underline;
+}
+#thank{
+  font-family: 'Times New Roman', Times, serif;
+  font-weight:bolder;
+}
+
+@keyframes fadeIn {
+    from{opacity: 0;transform: scale(0.85);}
+    to{opacity: 1;transform: scale(1);
+
+    }
+}
+@keyframes slideDown {
+    from{transform:translateY(-50px);opacity: 0;}
+    to{transform:translateY(0);opacity:1;}
+}
+@keyframes fadeInUp {
+    from{transform:translateY(30px);opacity: 0;}
+    to{transform:translateY(0);opacity:1;}
+}
+@keyframes pulse {
+    0%{
+        box-shadow: 0 0 0px rgba(186,134,11,0.6);
+    }
+   50%{
+        box-shadow: 0 0 25px rgba(186,134,11,0.8);
+    }
+    100%{
+        box-shadow: 0 0 0px rgba(186,134,11,0.6);
+    }
+}
+.error{
+    display:block;
+    height: 14px;
+    color: red;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 2px;
+}

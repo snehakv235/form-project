@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="containers p-5 mt-5 ">
+    <h1 class="heading">Registration Form</h1>
+    <form action="">
+        <input id="name" type="text"  placeholder="Full Name" required ><br>
+        <small  class="error" id="NameError"></small>   
+        <!-- shows small error below -->
+
+        <input  id="email" type="email" placeholder="📧Email" required><br>
+        <small class="error" id="EmailError"></small>
+
+        <input id="Phone-number" type="number" placeholder="📞Phone Number" required><br>
+        <small class="error"  id="PhoneError"></small>
+
+        <input id="password" type="password" placeholder="Password"
+        title="'password must not be word 'password 'itself,&#10;and not a userName&#10;must not be less than 8 character '" required><br>
+        <small class="error"  id="PasswordError"></small>
+
+        <input id="Confirm-password" type="password" placeholder="Confirm Password" required><br>
+        <small class="error"  id="ConfirmError"></small>
+
+        <input id="dateofbirth " type="date" required> 
+         <button class="  button p-2 rounded-pill text-white w-100  mt-3 " >submit</button>
+    </form>
+    </div>
+    <div class="success rounded-4" style="display: none;">
+        <h2 id="notify">Dear user! please check your deatils😊:</h2>
+        <p ><strong>Name:<span id="confirmName"></span></strong></p>
+        <p ><strong>Email:<span id="confirmEmail"></span></strong></p>
+        <p ><strong>Phone-number:<span id="confirmNum"></span></strong></p>
+        <button class="final">SUBMIT</button>
+        <button class="changes">EDIT</button>
+        <span id="thank" style="display: none;">Thank you for registration❤️</span>
+      
+
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
